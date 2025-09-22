@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sakthikumar G — Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="dark">
+    <header class="container nav">
+      <div class="brand">Sakthikumar G</div>
+      <nav class="menu">
+        <a href="#about">About</a>
+        <a href="#stack">Tech Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+        <button id="themeToggle" aria-label="Toggle theme">◐</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-inner">
+          <h1 class="title">Sakthikumar G</h1>
+          <p class="subtitle">Web Developer</p>
+          <p class="lead">Building scalable systems with precision and purpose</p>
+          <p class="desc">
+            Passionate web developer with expertise in Java, Spring Boot, and database technologies. I specialize in creating robust, scalable applications with clean architecture and optimal performance.
+          </p>
+          <div class="cta">
+            <a href="#projects" class="btn">View Projects ▾</a>
+            <a href="assets/Sakthikumar_G_Resume_.pdf" download class="btn secondary">⬇ Download Resume</a>
+          </div>
+          <div class="scroll">↓</div>
+        </div>
+      </section>
+
+      <section id="about" class="container section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid card-grid">
+          <div class="about-intro card">
+            <h3>Passionate About Building Complete Web Solutions</h3>
+            <p>
+              I bring a strong foundation and hands-on experience building scalable, high-performance web applications across the full stack with a focus on clean architecture and maintainability.
+            </p>
+          </div>
+          <div class="card">
+            <h4>Education</h4>
+            <p>MCA & BCA graduate with strong CS fundamentals</p>
+          </div>
+          <div class="card">
+            <h4>Web Development Expertise</h4>
+            <p>Full‑stack development with Java, Spring Boot, and modern web tech</p>
+          </div>
+          <div class="card">
+            <h4>Problem Solver</h4>
+            <p>Systematic debugging, performance tuning, and optimization</p>
+          </div>
+          <div class="card">
+            <h4>Growth Mindset</h4>
+            <p>Continuous learning and best practices</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="stack" class="container section">
+        <h2 class="section-title">Tech Stack</h2>
+        <div class="chip-row">
+          <span class="chip">Frontend</span>
+          <span class="chip">Languages</span>
+          <span class="chip">Frameworks</span>
+          <span class="chip">Databases</span>
+          <span class="chip">APIs</span>
+          <span class="chip">Tools</span>
+        </div>
+        <div class="cards">
+          <div class="card"><h4>HTML/CSS</h4><span class="badge">Frontend</span></div>
+          <div class="card"><h4>JavaScript</h4><span class="badge">Frontend</span></div>
+          <div class="card"><h4>Java</h4><span class="badge">Languages</span></div>
+          <div class="card"><h4>Spring Boot</h4><span class="badge">Frameworks</span></div>
+          <div class="card"><h4>Python</h4><span class="badge">Languages</span></div>
+          <div class="card"><h4>MongoDB</h4><span class="badge">Databases</span></div>
+          <div class="card"><h4>Oracle SQL</h4><span class="badge">Databases</span></div>
+          <div class="card"><h4>REST API</h4><span class="badge">APIs</span></div>
+        </div>
+      </section>
+
+      <section id="projects" class="container section">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="muted">Showcase of applications and systems demonstrating technical expertise.</p>
+        <div class="filters">
+          <button class="chip active" data-filter="all">All</button>
+          <button class="chip" data-filter="enterprise">Enterprise Application</button>
+          <button class="chip" data-filter="microservice">Microservice</button>
+          <button class="chip" data-filter="fullstack">Full Stack Application</button>
+          <button class="chip" data-filter="financial">Financial System</button>
+          <button class="chip" data-filter="realtime">Real-time System</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card" data-type="enterprise">
+            <div class="tag">Enterprise Application</div>
+            <h3>Employee Management System</h3>
+            <p>Comprehensive REST API with RBAC, advanced search, and reporting.</p>
+            <div class="techs"><span>Java</span><span>Spring Boot</span><span>MongoDB</span><span>JWT</span><span>REST API</span></div>
+            <ul class="features">
+              <li>JWT Authentication & Authorization</li>
+              <li>Role-based Access Control (RBAC)</li>
+              <li>Advanced Search & Filtering</li>
+            </ul>
+          </article>
+
+          <article class="project-card" data-type="microservice">
+            <div class="tag">Microservice</div>
+            <h3>E-commerce Product Catalog API</h3>
+            <p>Scalable service with real-time inventory and price optimization.</p>
+            <div class="techs"><span>Spring Boot</span><span>Oracle SQL</span><span>Redis</span><span>REST API</span></div>
+            <ul class="features">
+              <li>Real-time Inventory</li>
+              <li>Dynamic Pricing</li>
+              <li>Category & Tag Management</li>
+            </ul>
+          </article>
+
+          <article class="project-card" data-type="fullstack">
+            <div class="tag">Full Stack Application</div>
+            <h3>Job Application Tracker</h3>
+            <p>Full‑stack app for tracking job applications with automation.</p>
+            <div class="techs"><span>Java</span><span>Spring Boot</span><span>MongoDB</span><span>Python</span></div>
+            <ul class="features">
+              <li>Status Tracking</li>
+              <li>Email Notifications</li>
+              <li>Interview Scheduling</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="certificates" class="container section">
+        <h2 class="section-title">Certificates</h2>
+        <p class="muted">Verified credentials highlighting continuous learning and applied skills.</p>
+        <div class="cards">
+          <a class="card certificate" href="https://coursera.org/verify/BS7G7Nk3YBQE" target="_blank" rel="noreferrer">
+            <img src="docs/assets/cert-sql.png" alt="SQL: A Practical Introduction for Querying Databases — IBM/Coursera certificate" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin-bottom:12px;">
+            <h4>SQL: A Practical Introduction for Querying Databases</h4>
+            <p class="muted">IBM (Coursera) — Issued Sep 18, 2025</p>
+            <span class="badge">Verify</span>
+          </a>
+          <a class="card certificate" href="https://coursera.org/verify/JWVQAX49QEMS" target="_blank" rel="noreferrer">
+            <img src="docs/assets/cert-excel.png" alt="Getting Started with Microsoft Excel — Coursera Project Network certificate" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin-bottom:12px;">
+            <h4>Getting Started with Microsoft Excel</h4>
+            <p class="muted">Coursera Project Network — Issued Sep 19, 2025</p>
+            <span class="badge">Verify</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="resume" class="container section">
+        <h2 class="section-title">Resume & Professional Profile</h2>
+        <div class="resume-grid">
+          <div class="card">
+            <h4>Professional Resume</h4>
+            <p>Download my complete resume with work experience and skills.</p>
+            <a class="btn" href="assets/Sakthikumar_G_Resume_.pdf" download>Download PDF</a>
+          </div>
+          <div class="card">
+            <h4>Professional Experience</h4>
+            <ul class="bullets">
+              <li>Web Developer focusing on Java/Spring Boot and full‑stack</li>
+              <li>Designed and implemented scalable REST APIs</li>
+              <li>Database design and optimization (MongoDB, Oracle SQL)</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Technical Skills</h4>
+            <ul class="bullets">
+              <li>Java, Spring Boot, Python</li>
+              <li>Frontend & backend development</li>
+              <li>REST API design and implementation</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="container section">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-grid">
+          <aside class="card contact-info">
+            <h4>Contact Information</h4>
+            <ul class="contact-list">
+              <li>
+                <span class="icon">✉</span>
+                <div>
+                  <div class="label">Email</div>
+                  <div class="value">sakthikumargunasekaran@gmail.com</div>
+                </div>
+              </li>
+              <li>
+                <span class="icon">in</span>
+                <div>
+                  <div class="label">LinkedIn</div>
+                  <div class="value">linkedin.com/in/sakthi2001</div>
+                </div>
+              </li>
+              <li>
+                <span class="icon">{ }</span>
+                <div>
+                  <div class="label">GitHub</div>
+                  <div class="value">github.com/sakthi981</div>
+                </div>
+              </li>
+              <li>
+                <span class="icon">📍</span>
+                <div>
+                  <div class="label">Location</div>
+                  <div class="value">Available for Remote Work</div>
+                </div>
+              </li>
+            </ul>
+          </aside>
+          <form class="card contact-form" id="contactForm">
+            <div class="grid-2">
+              <label>Full Name
+                <input type="text" name="name" placeholder="John Smith" required />
+              </label>
+              <label>Email Address
+                <input type="email" name="email" placeholder="john@example.com" required />
+              </label>
+            </div>
+            <label>Subject
+              <input type="text" name="subject" placeholder="Project Discussion / Job Opportunity" />
+            </label>
+            <label>Message
+              <textarea name="message" rows="6" placeholder="Tell me about your project, requirements, or collaboration ideas..." required></textarea>
+            </label>
+            <button class="btn" type="submit">✈ Send Message</button>
+          </form>
+        </div>
+        <div class="quick-actions container-narrow">
+          <div class="card">
+            <h4>Quick Actions</h4>
+            <div class="qa-buttons">
+              <a class="action" href="mailto:sakthikumargunasekaran@gmail.com">Send Direct Email</a>
+              <a class="action" href="https://linkedin.com/in/sakthi2001" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
+              <a class="action" href="https://github.com/sakthi981" target="_blank" rel="noreferrer">View GitHub Profile</a>
+              <a class="action" href="assets/Sakthikumar_G_Resume_.pdf" download>Download Resume</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+      <section class="container section banner">
+        <div class="banner-panel">
+          <h3>Open to Opportunities</h3>
+          <p>
+            I'm currently seeking opportunities to contribute my web development expertise to
+            innovative projects. Whether you're looking for a dedicated team member or considering
+            freelance collaboration, I'd love to discuss how we can work together to build something
+            exceptional.
+          </p>
+        </div>
+      </section>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <div class="brand">Sakthikumar G</div>
+          <p>Web Developer specializing in Java, Spring Boot, and full‑stack application development. Passionate about building robust, efficient solutions.</p>
+          <p class="muted small">Built with ❤ using HTML, CSS, and JS</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#stack">Tech Stack</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#resume">Resume</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Connect With Me</h4>
+          <ul class="footer-links">
+            <li><a href="https://linkedin.com/in/sakthi2001" target="_blank" rel="noreferrer">LinkedIn</a></li>
+            <li><a href="https://github.com/sakthi981" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="mailto:sakthikumargunasekaran@gmail.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+  </html>
+
+
+
