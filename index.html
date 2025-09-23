@@ -3,14 +3,24 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sakthikumar G — Web Developer</title>
+    <title>Sakthikumar G — Java Full Stack Developer</title>
+    <meta name="description" content="Portfolio of Sakthikumar G, Java Full Stack Developer specializing in Java, Spring Boot, MongoDB, and modern web development." />
+    <meta name="theme-color" content="#0b0b0b" />
+    <meta property="og:title" content="Sakthikumar G — Java Full Stack Developer" />
+    <meta property="og:description" content="Projects in Java, Spring Boot, MongoDB, and web development. Driver Drowsiness Detection, Portfolio, and more." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="/" />
+    <meta property="og:image" content="docs/assets/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical" href="/" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body class="dark">
-    <header class="container nav">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="container nav" role="banner">
       <div class="brand">Sakthikumar G</div>
       <nav class="menu">
         <a href="#about">About</a>
@@ -23,11 +33,11 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main" role="main">
       <section class="hero" id="home">
         <div class="container hero-inner">
-          <h1 class="title">Sakthikumar G</h1>
-          <p class="subtitle">Web Developer</p>
+          <h1 class="title reveal">Sakthikumar G</h1>
+          <p class="subtitle reveal-up">Java Full Stack Developer</p>
           <p class="lead">Building scalable systems with precision and purpose</p>
           <p class="desc">
             Passionate web developer with expertise in Java, Spring Boot, and database technologies. I specialize in creating robust, scalable applications with clean architecture and optimal performance.
@@ -40,7 +50,7 @@
         </div>
       </section>
 
-      <section id="about" class="container section">
+      <section id="about" class="container section reveal">
         <h2 class="section-title">About Me</h2>
         <div class="about-grid card-grid">
           <div class="about-intro card">
@@ -68,7 +78,7 @@
         </div>
       </section>
 
-      <section id="stack" class="container section">
+      <section id="stack" class="container section reveal">
         <h2 class="section-title">Tech Stack</h2>
         <div class="chip-row">
           <span class="chip">Frontend</span>
@@ -90,7 +100,7 @@
         </div>
       </section>
 
-      <section id="projects" class="container section">
+      <section id="projects" class="container section reveal">
         <h2 class="section-title">Featured Projects</h2>
         <p class="muted">Showcase of applications and systems demonstrating technical expertise.</p>
         <div class="filters">
@@ -102,55 +112,43 @@
           <button class="chip" data-filter="realtime">Real-time System</button>
         </div>
         <div class="project-grid">
-          <article class="project-card" data-type="enterprise">
-            <div class="tag">Enterprise Application</div>
-            <h3>Employee Management System</h3>
-            <p>Comprehensive REST API with RBAC, advanced search, and reporting.</p>
-            <div class="techs"><span>Java</span><span>Spring Boot</span><span>MongoDB</span><span>JWT</span><span>REST API</span></div>
-            <ul class="features">
-              <li>JWT Authentication & Authorization</li>
-              <li>Role-based Access Control (RBAC)</li>
-              <li>Advanced Search & Filtering</li>
-            </ul>
-          </article>
-
-          <article class="project-card" data-type="microservice">
-            <div class="tag">Microservice</div>
-            <h3>E-commerce Product Catalog API</h3>
-            <p>Scalable service with real-time inventory and price optimization.</p>
-            <div class="techs"><span>Spring Boot</span><span>Oracle SQL</span><span>Redis</span><span>REST API</span></div>
-            <ul class="features">
-              <li>Real-time Inventory</li>
-              <li>Dynamic Pricing</li>
-              <li>Category & Tag Management</li>
-            </ul>
-          </article>
-
           <article class="project-card" data-type="fullstack">
             <div class="tag">Full Stack Application</div>
-            <h3>Job Application Tracker</h3>
-            <p>Full‑stack app for tracking job applications with automation.</p>
-            <div class="techs"><span>Java</span><span>Spring Boot</span><span>MongoDB</span><span>Python</span></div>
+            <h3>Personal Portfolio Website</h3>
+            <p>Responsive, accessible portfolio showcasing projects, tech stack, and certificates.</p>
+            <div class="techs"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
             <ul class="features">
-              <li>Status Tracking</li>
-              <li>Email Notifications</li>
-              <li>Interview Scheduling</li>
+              <li>Dark/Light theme toggle</li>
+              <li>Sections for About, Tech Stack, Projects, Certificates, Resume, Contact</li>
+              <li>Mobile-first responsive layout</li>
+            </ul>
+          </article>
+
+          <article class="project-card" data-type="realtime">
+            <div class="tag">Real-time System</div>
+            <h3>Driver Drowsiness Detection</h3>
+            <p>Real-time eye-blink monitoring with alerts to prevent drowsy driving.</p>
+            <div class="techs"><span>Python</span><span>Flask</span><span>OpenCV</span><span>MediaPipe</span><span>Socket.IO</span></div>
+            <ul class="features">
+              <li>Eye Aspect Ratio (EAR) based detection</li>
+              <li>Live video stream with on-frame alerts</li>
+              <li>Audio alarm and WebSocket notifications</li>
             </ul>
           </article>
         </div>
       </section>
 
-      <section id="certificates" class="container section">
+      <section id="certificates" class="container section reveal">
         <h2 class="section-title">Certificates</h2>
         <p class="muted">Verified credentials highlighting continuous learning and applied skills.</p>
         <div class="cards">
-          <a class="card certificate" href="https://coursera.org/verify/BS7G7Nk3YBQE" target="_blank" rel="noreferrer">
+          <a class="card certificate" href="https://coursera.org/verify/BS7G7Nk3YBQE" target="_blank" rel="noopener noreferrer">
             <img src="docs/assets/cert-sql.png" alt="SQL: A Practical Introduction for Querying Databases — IBM/Coursera certificate" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin-bottom:12px;">
             <h4>SQL: A Practical Introduction for Querying Databases</h4>
             <p class="muted">IBM (Coursera) — Issued Sep 18, 2025</p>
             <span class="badge">Verify</span>
           </a>
-          <a class="card certificate" href="https://coursera.org/verify/JWVQAX49QEMS" target="_blank" rel="noreferrer">
+          <a class="card certificate" href="https://coursera.org/verify/JWVQAX49QEMS" target="_blank" rel="noopener noreferrer">
             <img src="docs/assets/cert-excel.png" alt="Getting Started with Microsoft Excel — Coursera Project Network certificate" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin-bottom:12px;">
             <h4>Getting Started with Microsoft Excel</h4>
             <p class="muted">Coursera Project Network — Issued Sep 19, 2025</p>
@@ -159,7 +157,7 @@
         </div>
       </section>
 
-      <section id="resume" class="container section">
+      <section id="resume" class="container section reveal">
         <h2 class="section-title">Resume & Professional Profile</h2>
         <div class="resume-grid">
           <div class="card">
@@ -186,7 +184,7 @@
         </div>
       </section>
 
-      <section id="contact" class="container section">
+      <section id="contact" class="container section reveal">
         <h2 class="section-title">Get In Touch</h2>
         <div class="contact-grid">
           <aside class="card contact-info">
@@ -196,21 +194,21 @@
                 <span class="icon">✉</span>
                 <div>
                   <div class="label">Email</div>
-                  <div class="value">sakthikumargunasekaran@gmail.com</div>
+                  <div class="value"><a href="mailto:sakthikumargunasekaran@gmail.com">sakthikumargunasekaran@gmail.com</a></div>
                 </div>
               </li>
               <li>
                 <span class="icon">in</span>
                 <div>
                   <div class="label">LinkedIn</div>
-                  <div class="value">linkedin.com/in/sakthi2001</div>
+                  <div class="value"><a href="https://linkedin.com/in/sakthi2001" target="_blank" rel="noopener noreferrer">linkedin.com/in/sakthi2001</a></div>
                 </div>
               </li>
               <li>
                 <span class="icon">{ }</span>
                 <div>
                   <div class="label">GitHub</div>
-                  <div class="value">github.com/sakthi981</div>
+                  <div class="value"><a href="https://github.com/sakthi981" target="_blank" rel="noopener noreferrer">github.com/sakthi981</a></div>
                 </div>
               </li>
               <li>
@@ -218,6 +216,13 @@
                 <div>
                   <div class="label">Location</div>
                   <div class="value">Available for Remote Work</div>
+                </div>
+              </li>
+              <li>
+                <span class="icon">📄</span>
+                <div>
+                  <div class="label">Resume</div>
+                  <div class="value"><a href="assets/Sakthikumar_G_Resume_.pdf" download>Download PDF</a></div>
                 </div>
               </li>
             </ul>
@@ -240,20 +245,10 @@
             <button class="btn" type="submit">✈ Send Message</button>
           </form>
         </div>
-        <div class="quick-actions container-narrow">
-          <div class="card">
-            <h4>Quick Actions</h4>
-            <div class="qa-buttons">
-              <a class="action" href="mailto:sakthikumargunasekaran@gmail.com">Send Direct Email</a>
-              <a class="action" href="https://linkedin.com/in/sakthi2001" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
-              <a class="action" href="https://github.com/sakthi981" target="_blank" rel="noreferrer">View GitHub Profile</a>
-              <a class="action" href="assets/Sakthikumar_G_Resume_.pdf" download>Download Resume</a>
-            </div>
-          </div>
-        </div>
+        
       </section>
     </main>
-      <section class="container section banner">
+      <section class="container section banner reveal">
         <div class="banner-panel">
           <h3>Open to Opportunities</h3>
           <p>
@@ -265,7 +260,7 @@
         </div>
       </section>
 
-    <footer class="footer">
+    <footer class="footer" role="contentinfo">
       <div class="container footer-grid">
         <div class="footer-col">
           <div class="brand">Sakthikumar G</div>
@@ -294,7 +289,7 @@
       </div>
     </footer>
 
-    <script src="main.js"></script>
+    <script src="main.js" defer></script>
   </body>
   </html>
 
